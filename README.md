@@ -2,7 +2,7 @@
 
 This repository contains only Nexus Office desktop installer archives. It does not contain the application source code.
 
-Download the ZIP for your operating system from [Releases](https://github.com/Nexus-Office-room/Nexus-Office-Downloads/releases/latest):
+Download the ZIP for your operating system from [Releases](https://github.com/Nexcode-Labs/Nexus-Office-Downloads/releases/latest):
 
 - **Linux:** Ubuntu/Debian `.deb` or portable `.AppImage` installer.
 - **macOS:** choose the Apple Silicon or Intel `.dmg` inside the ZIP.
